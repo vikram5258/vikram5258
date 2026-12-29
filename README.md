@@ -3,7 +3,7 @@
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=70A5FD&center=true&vCenter=true&width=600&lines=From+machines+to+software;From+my+code+to+our+team;Still+taking+things+apart;Still+learning" alt="From machines to software, from my code to our team, still learning"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=70A5FD&center=true&vCenter=true&width=600&lines=TypeScript+%7C+React+%7C+Next.js+%7C+Node.js;Python+%7C+FastAPI+%7C+Flask;Rust+%7C+Axum;Learning+AI+agents+with+LangGraph" alt="TypeScript, React, Next.js, Node.js, Python and Rust"/>
 </div>
 
 <div align="center">
@@ -16,17 +16,15 @@
 
 ## Hi, I'm Vikram
 
-I trained as a mechanical engineer and came to software later than most people I work with.
+I'm a senior full stack engineer from Hyderabad who enjoys finding out how things work.
 
-In the beginning I wanted to prove I belonged. A good day was one where my code worked. When it didn't, I kept quiet and stayed with it until it did.
+I've spent the last six years building web products, mostly in teams and sometimes leading one.
 
-Then I was given a small team to lead, and that stopped being enough. If I fixed something quietly, nobody else learned from it. I had to slow down, ask more questions, and get comfortable with people solving things differently from how I would.
+I'm drawn to the parts people don't see: payments that have to be right, systems that have to recover, and lately, how AI agents remember and decide.
 
-Some time after that, I was completely sure about something in production, and I was wrong. The bug was easy to forget. How sure I had been was not. I say my assumptions out loud now, and I find it much easier to say "I don't know yet".
+I learn by building small versions of things, and I leave my notes here in case they help someone else.
 
-My first question has changed too. It used to be "how do I build this?" These days it's "who needs this, and what happens to them if it breaks?"
-
-I still take things apart to understand them. That's probably the mechanical engineer in me. But I've stopped trying to know everything. I'd rather be someone people are glad to have on the team, and still be learning ten years from now.
+Say hello on [LinkedIn](https://www.linkedin.com/in/vikram-yellasiri) or by [email](mailto:vikram.yellasiri@gmail.com).
 
 ---
 
@@ -36,13 +34,13 @@ I still take things apart to understand them. That's probably the mechanical eng
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/vikram5258/nextjs-production-failures">nextjs-production-failures</a></h3>
-      <p>Notes from the times production proved me wrong, with the fixes, so others can skip the same mistakes.</p>
+      <p>Next.js problems that only show up in production, with the causes and fixes.</p>
       <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js"/>
       <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis"/>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/vikram5258/curd">curd</a></h3>
-      <p>I got curious about the editor I use every day, so I wrote a small one. It kept growing.</p>
+      <p>A terminal code editor I wrote to find out how editors work. It kept growing.</p>
       <img src="https://img.shields.io/badge/Rust-B7410E?style=flat-square&logo=rust&logoColor=white" alt="Rust"/>
     </td>
   </tr>
@@ -50,7 +48,9 @@ I still take things apart to understand them. That's probably the mechanical eng
 
 ---
 
-## Tools I Use
+<details>
+<summary><b>Tools I use</b></summary>
+<br>
 
 <div align="center">
 
@@ -112,6 +112,8 @@ I still take things apart to understand them. That's probably the mechanical eng
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
 </div>
+
+</details>
 
 <div align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:70a5fd,100:0d1117&height=100&section=footer" alt=""/>
