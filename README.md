@@ -3,7 +3,7 @@
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=70A5FD&center=true&vCenter=true&width=600&lines=TypeScript+%7C+React+%7C+Next.js+%7C+Node.js;Python+%7C+FastAPI+%7C+Flask;Rust+%7C+Axum;Learning+AI+agents+with+LangGraph;Payments%2C+APIs+and+cloud;I+build+small+versions+to+learn" alt="TypeScript, React, Next.js, Node.js, Python and Rust"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=70A5FD&center=true&vCenter=true&width=600&lines=From+machines+to+software;From+my+code+to+our+team;Still+taking+things+apart;Still+learning" alt="From machines to software, from my code to our team, still learning"/>
 </div>
 
 <div align="center">
@@ -14,29 +14,19 @@
 
 ---
 
-## How I Got Here
+## Hi, I'm Vikram
 
-**It started with machines.** I studied mechanical engineering. Later, code became the thing I wanted to take apart.
+I trained as a mechanical engineer and came to software later than most people I work with.
 
-**First, I learned to make things work.** My first developer job was APIs, cloud servers and teaching software to read documents. Then I was leading a team of four: planning the work, reviewing code, and answering for what we shipped. That's when the job stopped being about my code and became about our result.
+In the beginning I wanted to prove I belonged. A good day was one where my code worked. When it didn't, I kept quiet and stayed with it until it did.
 
-**Then I learned to make things easier for others.** I worked on a React framework where anyone on the team could add a screen with a bit of configuration. We agreed on shared standards, and the work got simpler for everyone.
+Then I was given a small team to lead, and that stopped being enough. If I fixed something quietly, nobody else learned from it. I had to slow down, ask more questions, and get comfortable with people solving things differently from how I would.
 
-**Then production corrected me.** I assumed a payment event arrives once. It doesn't. Now I ask "what if this happens twice?" before I ask "does this work?"
+Some time after that, I was completely sure about something in production, and I was wrong. The bug was easy to forget. How sure I had been was not. I say my assumptions out loud now, and I find it much easier to say "I don't know yet".
 
-**Along the way, I got curious about what's underneath.** I picked up Rust through small experiments. Two years later, I had written my own terminal code editor in it.
+My first question has changed too. It used to be "how do I build this?" These days it's "who needs this, and what happens to them if it breaks?"
 
-**Now I'm learning AI agents the same way:** build a small one, break it, and only then see what the frameworks do for me.
-
-## How I Work With a Team
-
-- **I listen first.** Product, design and support often see the real problem before engineers do.
-- **I explain the why.** In a review or a design discussion, the reason matters more than the fix.
-- **I keep it simple,** so the next person can change it without me.
-- **I own my mistakes** and share what I learned, so we only make them once.
-- **I like decisions we can check.** Tests and numbers help a team agree faster than opinions do.
-
-I work every day with product, design and backend colleagues in another country, so clear writing and trust matter a lot to me.
+I still take things apart to understand them. That's probably the mechanical engineer in me. But I've stopped trying to know everything. I'd rather be someone people are glad to have on the team, and still be learning ten years from now.
 
 ---
 
@@ -46,13 +36,13 @@ I work every day with product, design and backend colleagues in another country,
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/vikram5258/nextjs-production-failures">nextjs-production-failures</a></h3>
-      <p>Next.js problems that only show up in production, and how I fixed them.</p>
+      <p>Notes from the times production proved me wrong, with the fixes, so others can skip the same mistakes.</p>
       <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js"/>
       <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis"/>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/vikram5258/curd">curd</a></h3>
-      <p>My own terminal code editor, with git, language servers and an AI panel.</p>
+      <p>I got curious about the editor I use every day, so I wrote a small one. It kept growing.</p>
       <img src="https://img.shields.io/badge/Rust-B7410E?style=flat-square&logo=rust&logoColor=white" alt="Rust"/>
     </td>
   </tr>
@@ -60,7 +50,7 @@ I work every day with product, design and backend colleagues in another country,
 
 ---
 
-## Tech Stack
+## Tools I Use
 
 <div align="center">
 
