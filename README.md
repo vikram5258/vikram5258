@@ -3,7 +3,7 @@
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=70A5FD&center=true&vCenter=true&width=600&lines=TypeScript+%7C+React+%7C+Next.js+%7C+Node.js;Python+%7C+FastAPI+%7C+Flask;Rust+%7C+Axum;Payments%2C+APIs+and+cloud;I+build+small+versions+to+learn" alt="TypeScript, React, Next.js, Node.js, Python and Rust"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=70A5FD&center=true&vCenter=true&width=600&lines=TypeScript+%7C+React+%7C+Next.js+%7C+Node.js;Python+%7C+FastAPI+%7C+Flask;Rust+%7C+Axum;Learning+AI+agents+with+LangGraph;Payments%2C+APIs+and+cloud;I+build+small+versions+to+learn" alt="TypeScript, React, Next.js, Node.js, Python and Rust"/>
 </div>
 
 <div align="center">
@@ -75,6 +75,23 @@ I've spent six years building web products, and the payments, email and cloud wo
 ![Axum](https://img.shields.io/badge/Axum-B7410E?style=flat-square&logo=rust&logoColor=white)
 ![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white)
 ![Jest](https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white)
+
+**AI at Work**
+
+![Azure AI Builder](https://img.shields.io/badge/Azure_AI_Builder-0078D4?style=flat-square&logoColor=white)
+![Google Document AI](https://img.shields.io/badge/Google_Document_AI-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+![Llama](https://img.shields.io/badge/Llama-0467DF?style=flat-square&logo=meta&logoColor=white)
+![YOLO](https://img.shields.io/badge/YOLO-111F68?style=flat-square&logoColor=white)
+![Power Automate](https://img.shields.io/badge/Power_Automate-0066FF?style=flat-square&logoColor=white)
+
+**AI Agents (learning now)**
+
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white)
+![LangSmith](https://img.shields.io/badge/LangSmith-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white)
+![pgvector](https://img.shields.io/badge/pgvector-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![FalkorDB](https://img.shields.io/badge/FalkorDB-6D28D9?style=flat-square&logoColor=white)
 
 **Databases**
 
