@@ -14,27 +14,25 @@
 
 ---
 
-## Who I Am
+## How I Got Here
 
-I'm a mechanical engineer who moved into software and never lost the habit of opening things up to see how they work.
+**It started with machines.** I studied mechanical engineering. Later, code became the thing I wanted to take apart.
 
-I'm a full stack engineer by job and a tinkerer by nature. When I use something every day, I end up wanting to build a small version of it.
+**First, I learned to make things work.** My first developer job was APIs, cloud servers and teaching software to read documents. Then I was leading a team of four, and reading other people's code became as much a part of the job as writing my own.
 
-## What I'm Into
+**Then I learned to build less.** I worked on a React framework where a new screen is a bit of configuration, not another pile of components. The best code was often the code nobody had to write.
 
-- **What happens underneath:** what Node.js, React and databases really do when my code runs
-- **Rust:** I like it enough to have written my own terminal code editor in it
-- **AI agents:** how they use tools, remember things, and know when to ask a person
-- **Knowledge graphs and the maths behind AI**
-- **Payments:** the small details that stop someone being charged twice
+**Then production corrected me.** I assumed a payment event arrives once. It doesn't. Now I ask "what if this happens twice?" before I ask "does this work?"
 
-## How I Work
+**Along the way, I got curious about what's underneath.** I picked up Rust through small experiments. Two years later, I had written my own terminal code editor in it.
 
-I pick the simple option, and I'll argue for it. I write the test first. I measure before I say something is faster.
+**Now I'm learning AI agents the same way:** build a small one, break it, and only then see what the frameworks do for me.
+
+> What stayed with me: keep it simple, write the test first, and measure before calling anything faster.
 
 ---
 
-## Things I've Made
+## Built Along the Way
 
 <table>
   <tr>
