@@ -3,7 +3,7 @@
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=70A5FD&center=true&vCenter=true&width=600&lines=TypeScript+%7C+React+%7C+Next.js+%7C+Node.js;Python+and+Rust+for+AI+and+tools;Payments%2C+APIs+and+cloud;I+build+small+versions+to+learn" alt="TypeScript, React, Next.js, Node.js, Python and Rust"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=70A5FD&center=true&vCenter=true&width=600&lines=TypeScript+%7C+React+%7C+Next.js+%7C+Node.js;Python+%7C+FastAPI+%7C+Flask;Rust+%7C+Axum;Payments%2C+APIs+and+cloud;I+build+small+versions+to+learn" alt="TypeScript, React, Next.js, Node.js, Python and Rust"/>
 </div>
 
 <div align="center">
@@ -70,6 +70,9 @@ I've spent six years building web products, and the payments, email and cloud wo
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
 ![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-3BABC3?style=flat-square&logo=flask&logoColor=white)
+![Axum](https://img.shields.io/badge/Axum-B7410E?style=flat-square&logo=rust&logoColor=white)
 ![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white)
 ![Jest](https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white)
 
