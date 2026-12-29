@@ -1,18 +1,96 @@
-# Hi, I'm Vikram
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1b27,100:70a5fd&height=200&section=header&text=Vikram%20Yellasiri&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Senior%20Full%20Stack%20Engineer&descAlignY=60&descColor=70a5fd" alt="Vikram Yellasiri, Senior Full Stack Engineer"/>
+</div>
 
-I'm a full stack engineer in Hyderabad. I've spent six years building web products with TypeScript, Node.js and React, and the payments, email and cloud work behind them.
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=70A5FD&center=true&vCenter=true&width=600&lines=TypeScript+%7C+React+%7C+Next.js+%7C+Node.js;Python+and+Rust+for+AI+and+tools;Payments%2C+APIs+and+cloud;I+build+small+versions+to+learn" alt="TypeScript, React, Next.js, Node.js, Python and Rust"/>
+</div>
 
-I like knowing how things work underneath. Most of what I put here is me taking something I use every day and building a small version of it.
+<div align="center">
+  <a href="https://www.linkedin.com/in/vikram-yellasiri"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:vikram.yellasiri@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <img src="https://komarev.com/ghpvc/?username=vikram5258&style=for-the-badge&color=70a5fd&label=PROFILE+VIEWS" alt="Profile views"/>
+</div>
 
-**Worth a look**
+---
 
-- [nextjs-production-failures](https://github.com/vikram5258/nextjs-production-failures): Next.js problems that only show up in production, and how I fixed them
-- [curd](https://github.com/vikram5258/curd): my own terminal code editor, written in Rust
+## About Me
 
-**What I work with**
+I started with Mechanical Engineering, then discovered software and never looked back.
 
-- **Web:** TypeScript, Node.js, React, Next.js
-- **AI and tools:** Python, Rust
-- **Data and cloud:** PostgreSQL, MongoDB, AWS, Terraform, Docker
+I've spent six years building web products, and the payments, email and cloud work behind them. I like knowing how things work underneath, so I take things I use every day and build small versions of them.
 
-[LinkedIn](https://www.linkedin.com/in/vikram-yellasiri) · [Email](mailto:vikram.yellasiri@gmail.com)
+- Own **Stripe payments** for a UK subscription store: one-off, subscription and gift orders
+- Built a **metadata-driven React framework** for AI agent screens
+- Shipped **OCR pipelines** with Azure AI Builder that replaced manual data entry
+- Set up **autoscaling AWS infrastructure** with Terraform
+- Led a **backend team of four**
+
+---
+
+## Worth a Look
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/vikram5258/nextjs-production-failures">nextjs-production-failures</a></h3>
+      <p>Next.js problems that only show up in production, and how I fixed them.</p>
+      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js"/>
+      <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis"/>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/vikram5258/curd">curd</a></h3>
+      <p>My own terminal code editor, with git, language servers and an AI panel.</p>
+      <img src="https://img.shields.io/badge/Rust-B7410E?style=flat-square&logo=rust&logoColor=white" alt="Rust"/>
+    </td>
+  </tr>
+</table>
+
+---
+
+## Tech Stack
+
+<div align="center">
+
+**Languages**
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-B7410E?style=flat-square&logo=rust&logoColor=white)
+
+**Frontend**
+
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Redux](https://img.shields.io/badge/Redux-764ABC?style=flat-square&logo=redux&logoColor=white)
+
+**Backend**
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white)
+![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white)
+![Jest](https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white)
+
+**Databases**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+
+**Cloud & DevOps**
+
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+
+</div>
+
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:70a5fd,100:0d1117&height=100&section=footer" alt=""/>
+</div>
