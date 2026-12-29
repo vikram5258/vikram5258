@@ -14,21 +14,27 @@
 
 ---
 
-## About Me
+## Who I Am
 
-I started with Mechanical Engineering, then discovered software and never looked back.
+I'm a mechanical engineer who moved into software and never lost the habit of opening things up to see how they work.
 
-I've spent six years building web products, and the payments, email and cloud work behind them. I like knowing how things work underneath, so I take things I use every day and build small versions of them.
+I'm a full stack engineer by job and a tinkerer by nature. When I use something every day, I end up wanting to build a small version of it.
 
-- Own **Stripe payments** for a UK subscription store: one-off, subscription and gift orders
-- Built a **metadata-driven React framework** for AI agent screens
-- Shipped **OCR pipelines** with Azure AI Builder that replaced manual data entry
-- Set up **autoscaling AWS infrastructure** with Terraform
-- Led a **backend team of four**
+## What I'm Into
+
+- **What happens underneath:** what Node.js, React and databases really do when my code runs
+- **Rust:** I like it enough to have written my own terminal code editor in it
+- **AI agents:** how they use tools, remember things, and know when to ask a person
+- **Knowledge graphs and the maths behind AI**
+- **Payments:** the small details that stop someone being charged twice
+
+## How I Work
+
+I pick the simple option, and I'll argue for it. I write the test first. I measure before I say something is faster.
 
 ---
 
-## Worth a Look
+## Things I've Made
 
 <table>
   <tr>
@@ -76,7 +82,7 @@ I've spent six years building web products, and the payments, email and cloud wo
 ![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white)
 ![Jest](https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white)
 
-**AI at Work**
+**AI**
 
 ![Azure AI Builder](https://img.shields.io/badge/Azure_AI_Builder-0078D4?style=flat-square&logoColor=white)
 ![Google Document AI](https://img.shields.io/badge/Google_Document_AI-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
