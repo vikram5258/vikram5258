@@ -18,9 +18,9 @@
 
 **It started with machines.** I studied mechanical engineering. Later, code became the thing I wanted to take apart.
 
-**First, I learned to make things work.** My first developer job was APIs, cloud servers and teaching software to read documents. Then I was leading a team of four, and reading other people's code became as much a part of the job as writing my own.
+**First, I learned to make things work.** My first developer job was APIs, cloud servers and teaching software to read documents. Then I was leading a team of four: planning the work, reviewing code, and answering for what we shipped. That's when the job stopped being about my code and became about our result.
 
-**Then I learned to build less.** I worked on a React framework where a new screen is a bit of configuration, not another pile of components. The best code was often the code nobody had to write.
+**Then I learned to make things easier for others.** I worked on a React framework where anyone on the team could add a screen with a bit of configuration. We agreed on shared standards, and the work got simpler for everyone.
 
 **Then production corrected me.** I assumed a payment event arrives once. It doesn't. Now I ask "what if this happens twice?" before I ask "does this work?"
 
@@ -28,7 +28,15 @@
 
 **Now I'm learning AI agents the same way:** build a small one, break it, and only then see what the frameworks do for me.
 
-> What stayed with me: keep it simple, write the test first, and measure before calling anything faster.
+## How I Work With a Team
+
+- **I listen first.** Product, design and support often see the real problem before engineers do.
+- **I explain the why.** In a review or a design discussion, the reason matters more than the fix.
+- **I keep it simple,** so the next person can change it without me.
+- **I own my mistakes** and share what I learned, so we only make them once.
+- **I like decisions we can check.** Tests and numbers help a team agree faster than opinions do.
+
+I work every day with product, design and backend colleagues in another country, so clear writing and trust matter a lot to me.
 
 ---
 
