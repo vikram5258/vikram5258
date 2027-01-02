@@ -3,7 +3,7 @@
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=70A5FD&center=true&vCenter=true&width=600&lines=Fullstack+Engineer+%7C+TypeScript+%7C+React+%7C+Next.js+%7C+Node.js;Python+%7C+FastAPI+%7C+Flask;Rust+%7C+Axum;Learning+AI+agents+with+LangGraph" alt="TypeScript, React, Next.js, Node.js, Python and Rust"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=70A5FD&center=true&vCenter=true&width=600&lines=TypeScript+%7C+React+%7C+Next.js+%7C+Node.js;Python+%7C+FastAPI+%7C+Flask;Rust+%7C+Axum;Learning+AI+agents+with+LangGraph" alt="TypeScript, React, Next.js, Node.js, Python and Rust"/>
 </div>
 
 <div align="center">
